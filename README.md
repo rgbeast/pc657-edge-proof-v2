@@ -28,7 +28,7 @@ bash lean/build.sh
 
 The script creates a fresh output directory, checks the [module list](lean/modules.txt) in dependency order and compares the final axiom reports. The first 295 modules prove `fiveColorStrongSpatialMixing`. Nine more establish the additional estimates. The [clean rebuild](clean_build.txt) took 6 h 27 min 43 s on the test machine. The [archived sources](PC657-kernel.zip) unpack to the exact contents of `lean/`.
 
-The [axiom reports](kernel_final_output.txt) list only `propext`, `Classical.choice` and `Quot.sound`. No proof uses `sorry`, `native_decide` or additional axioms. The modular build passed locally. A separate attempt to run the Physics Commons checker on a single-file adaptation timed out. There is no passing verdict from that checker.
+The [axiom reports](kernel_final_output.txt) list only `propext`, `Classical.choice` and `Quot.sound`. No proof uses `sorry`, `native_decide` or additional axioms. The modular build passed locally. A separate attempt to run the Physics Commons checker on a single-file adaptation timed out. There is no passing verdict from that checker. The [run log](log.md) documents the single-file input in `submission/` and both timeouts.
 
 ## Compare the registered statement
 

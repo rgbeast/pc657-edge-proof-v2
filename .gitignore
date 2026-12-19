@@ -1,0 +1,6 @@
+/.lake/
+/lean/build.*/
+/sessions/
+__pycache__/
+*.olean
+*.ilean
